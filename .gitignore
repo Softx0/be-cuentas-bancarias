@@ -3,3 +3,5 @@ dist
 build
 .vscode
 .env
+prisma/schema/generated/
+prisma/generated/

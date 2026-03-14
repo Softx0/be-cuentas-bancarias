@@ -1,22 +1,6 @@
 import { Request, Response } from 'express';
-import { PrismaClient } from '../../node_modules/@prisma/client';
-import { Pool } from 'pg';
-import { PrismaPg } from '@prisma/adapter-pg';
 import { createTaskSchema, updateTaskSchema, querySchema } from '../validators/task.validator';
-
-if (!process.env.DATABASE_URL) {
-  throw new Error('DATABASE_URL environment variable is not set');
-}
-
-const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
-});
-
-const adapter = new PrismaPg(pool);
-
-const prisma = new PrismaClient({
-  adapter,
-});
+import {prisma} from '../../shared/db/prisma-client';
 
 export class TaskController {
   // GET /tasks

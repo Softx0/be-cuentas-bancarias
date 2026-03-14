@@ -2,7 +2,7 @@ import 'dotenv/config';
 
 import express from 'express';
 import cors from 'cors';
-import { TaskController } from './controllers/task.controller';
+import { TaskController } from './acccount/controllers/task.controller';
 import swaggerUi from "swagger-ui-express";
 import { swaggerSpec} from "./swagger"; 
 
