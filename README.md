@@ -22,15 +22,11 @@ JWT_EXPIRES_IN=30d
 
 Command: `yarn install` or `yarn`
 
-4. Then you can init prisma config & execute yout migrations from prisma to postgreSQL
-
-Command: `yarn prisma init`
-
-Command: `yarn prisma migrate dev` or `npx prisma migrate deploy`
-
-4.0.1 Run the command to generated the prisma client
+4. Then you can execute the generated/ folder and your migrations from prisma to postgreSQL
 
 Command: `npx prisma generate`
+
+Command: `yarn prisma migrate dev` or `npx prisma migrate deploy`
 
 4.1 If you want the Prisma Studio
 
